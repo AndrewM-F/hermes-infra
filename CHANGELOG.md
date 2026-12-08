@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.52](https://github.com/AndrewM-F/hermes-infra/compare/hermes-infra-v0.2.51...hermes-infra-v0.2.52) (2026-12-08)
+
+
+### Documentation
+
+* citation-and-notice ([#248](https://github.com/AndrewM-F/hermes-infra/issues/248)) ([0081d1e](https://github.com/AndrewM-F/hermes-infra/commit/0081d1e1f29c8471ee46ba5d24fd83db6c74ed0d))
+
 ## [0.2.51](https://github.com/AndrewM-F/hermes-infra/compare/hermes-infra-v0.2.50...hermes-infra-v0.2.51) (2026-11-24)
 
 
