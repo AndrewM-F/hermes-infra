@@ -81,4 +81,4 @@ The measured baselines, regression budgets, and release checklist are documented
 
 ## License
 
-AGPL-3.0-only — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Apache-2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
