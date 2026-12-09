@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.53](https://github.com/AndrewM-F/hermes-infra/compare/hermes-infra-v0.2.52...hermes-infra-v0.2.53) (2026-12-09)
+
+
+### Maintenance
+
+* retire the old handle and keep the community files where each forge reads them ([#250](https://github.com/AndrewM-F/hermes-infra/issues/250)) ([21e40e0](https://github.com/AndrewM-F/hermes-infra/commit/21e40e0dae20350b584db37c1df74439e30c690c))
+
 ## [0.2.52](https://github.com/AndrewM-F/hermes-infra/compare/hermes-infra-v0.2.51...hermes-infra-v0.2.52) (2026-12-08)
 
 

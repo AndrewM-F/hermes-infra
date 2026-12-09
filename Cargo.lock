@@ -14,7 +14,7 @@ dependencies = [
 
 [[package]]
 name = "hermes-infra"
-version = "0.2.52"
+version = "0.2.53"
 dependencies = [
  "fs2",
  "serde_json",
